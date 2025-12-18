@@ -1,0 +1,319 @@
+{
+  "categories": [
+    {
+      "id": 1,
+      "nomCategorie": "Livres & Cours",
+      "description": "Manuels scolaires, livres universitaires",
+      "icone": "book"
+    },
+    {
+      "id": 2,
+      "nomCategorie": "Électronique",
+      "description": "Ordinateurs, téléphones, tablettes",
+      "icone": "laptop"
+    },
+    {
+      "id": 3,
+      "nomCategorie": "Vêtements",
+      "description": "Vêtements, chaussures, accessoires",
+      "icone": "shirt"
+    },
+    {
+      "id": 4,
+      "nomCategorie": "Mobilier",
+      "description": "Meubles pour chambre universitaire",
+      "icone": "chair"
+    },
+    {
+      "id": 5,
+      "nomCategorie": "Sport",
+      "description": "Équipements sportifs",
+      "icone": "basketball"
+    },
+    {
+      "id": 6,
+      "nomCategorie": "Autre",
+      "description": "Articles divers",
+      "icone": "grid"
+    }
+  ],
+  "users": [
+    {
+      "id": 1,
+      "nom": "Dupont",
+      "prenom": "Jean",
+      "email": "jean.dupont@email.com",
+      "mdp": "password123",
+      "universite": "Université de Paris",
+      "telephone": "0123456789",
+      "dateInscription": "2024-01-15T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "nom": "Martin",
+      "prenom": "Marie",
+      "email": "marie.martin@email.com",
+      "mdp": "password123",
+      "universite": "Université de Lyon",
+      "telephone": "0987654321",
+      "dateInscription": "2024-02-20T14:30:00.000Z"
+    },
+    {
+      "id": 3,
+      "nom": "Dubois",
+      "prenom": "Pierre",
+      "email": "pierre.dubois@email.com",
+      "mdp": "password123",
+      "universite": "Université de Marseille",
+      "telephone": "0567891234",
+      "dateInscription": "2024-03-10T09:15:00.000Z"
+    },
+    {
+      "id": 4,
+      "nom": "Feil",
+      "prenom": "Rebeka",
+      "email": "Moshe.Schiller74@gmail.com",
+      "mdp": "password123",
+      "universite": "Grimes, Schoen and Williamson University",
+      "telephone": "870.489.4697 x03116",
+      "dateInscription": "2025-12-17T17:03:22.463Z"
+    },
+    {
+      "id": 5,
+      "nom": "Homenick",
+      "prenom": "Arturo",
+      "email": "Ethelyn39@gmail.com",
+      "mdp": "password123",
+      "universite": "Christiansen - Brekke University",
+      "telephone": "1-815-705-5846",
+      "dateInscription": "2025-06-17T01:11:44.677Z"
+    },
+    {
+      "id": 6,
+      "nom": "Langosh",
+      "prenom": "Xavier",
+      "email": "Sydney69@hotmail.com",
+      "mdp": "password123",
+      "universite": "Feest LLC University",
+      "telephone": "(680) 577-1450 x768",
+      "dateInscription": "2025-04-20T17:16:38.700Z"
+    },
+    {
+      "id": 7,
+      "nom": "Lowe",
+      "prenom": "Kobe",
+      "email": "Sophia.Reynolds-Labadie@hotmail.com",
+      "mdp": "password123",
+      "universite": "Jacobi, Dicki and McKenzie University",
+      "telephone": "(299) 691-0810 x7107",
+      "dateInscription": "2025-10-21T16:31:52.218Z"
+    },
+    {
+      "id": 8,
+      "nom": "Raynor",
+      "prenom": "Sam",
+      "email": "Patience.Blick4@yahoo.com",
+      "mdp": "password123",
+      "universite": "West - Green University",
+      "telephone": "1-440-529-3444 x5949",
+      "dateInscription": "2025-07-08T04:19:59.150Z"
+    },
+    {
+      "id": 9,
+      "nom": "Langworth",
+      "prenom": "Adrien",
+      "email": "Taurean_Prohaska0@hotmail.com",
+      "mdp": "password123",
+      "universite": "Kshlerin - Sawayn University",
+      "telephone": "(556) 744-8643",
+      "dateInscription": "2025-04-16T23:23:09.882Z"
+    },
+    {
+      "id": 10,
+      "nom": "Beier",
+      "prenom": "Mertie",
+      "email": "Cecilia.Kuhlman21@yahoo.com",
+      "mdp": "password123",
+      "universite": "Krajcik - Bailey University",
+      "telephone": "354-794-9804 x281",
+      "dateInscription": "2024-12-31T01:55:29.357Z"
+    }
+  ],
+  "annonces": [
+    {
+      "id": 1,
+      "titre": "Refined Steel Keyboard",
+      "description": "Complectus cena ut averto coniecto. Ater sui quisquam stillicidium vulgivagus vestigium vitiosus quis.",
+      "prix": 263.26214259272297,
+      "categorieId": 3,
+      "utilisateurId": 10,
+      "datePublication": "2025-12-18T02:45:21.682Z",
+      "statut": "active",
+      "images": [
+        "https://picsum.photos/seed/YygUDfuH/1056/3361"
+      ],
+      "localisation": {
+        "latitude": -55.8165,
+        "longitude": 135.6153,
+        "adresse": "34002 Marvin Plaza",
+        "ville": "Lilliantown",
+        "codePostal": "50904-8104"
+      }
+    },
+    {
+      "id": 2,
+      "titre": "Modern Aluminum Towels",
+      "description": "Quis admitto quidem adipiscor ipsa alo. Et patria subito.",
+      "prix": 214.2974798086169,
+      "categorieId": 4,
+      "utilisateurId": 7,
+      "datePublication": "2025-12-17T17:52:34.611Z",
+      "statut": "active",
+      "images": [
+        "https://picsum.photos/seed/plHBLhX11/946/1044"
+      ],
+      "localisation": {
+        "latitude": 5.3512,
+        "longitude": 19.5327,
+        "adresse": "29169 Windsor Drive",
+        "ville": "South Rubyboro",
+        "codePostal": "18817"
+      }
+    },
+    {
+      "id": 3,
+      "titre": "Oriental Wooden Chicken",
+      "description": "Adnuo socius decet certus corrupti. Varius aegrus suadeo aptus defaeco sursum templum tersus uberrime perferendis.",
+      "prix": 381.0449294054019,
+      "categorieId": 3,
+      "utilisateurId": 4,
+      "datePublication": "2025-12-18T10:02:55.205Z",
+      "statut": "inactive",
+      "images": [
+        "https://picsum.photos/seed/wQ74waA/1065/1201"
+      ],
+      "localisation": {
+        "latitude": 2.8135,
+        "longitude": -38.7395,
+        "adresse": "10505 Elm Street",
+        "ville": "Rupertchester",
+        "codePostal": "34080"
+      }
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "expediteurId": 3,
+      "destinataireId": 10,
+      "annonceId": 2,
+      "contenu": "Vado subiungo bestia aurum amet suppellex deripio. Aequus sopor vito caput acceptus conor. Vestrum admoneo arguo tergiversatio enim cogo facilis theca repellendus.",
+      "dateEnvoi": "2025-12-18T08:49:04.313Z",
+      "lu": true
+    },
+    {
+      "id": 2,
+      "expediteurId": 8,
+      "destinataireId": 10,
+      "annonceId": 3,
+      "contenu": "Nostrum coruscus pel aequus conduco. Vix caute collum voco surculus. Ars non suscipio.",
+      "dateEnvoi": "2025-12-17T12:21:39.902Z",
+      "lu": false
+    },
+    {
+      "id": 3,
+      "expediteurId": 7,
+      "destinataireId": 6,
+      "annonceId": 3,
+      "contenu": "Conturbo ea conduco. Confido copiose pel cito demulceo cado. Crustulum enim absque debilito.",
+      "dateEnvoi": "2025-12-18T09:39:00.603Z",
+      "lu": true
+    }
+  ],
+  "notifications": [
+    {
+      "id": 1,
+      "utilisateurId": 3,
+      "type": "systeme",
+      "titre": "accedo aduro casus",
+      "message": "Clibanus defluo acidus copia desidero cubo avarus deripio.",
+      "dateCreation": "2025-12-18T08:45:02.789Z",
+      "lu": false
+    },
+    {
+      "id": 2,
+      "utilisateurId": 8,
+      "type": "message",
+      "titre": "quaerat occaecati tandem",
+      "message": "Tunc et artificiose vita peior acquiro.",
+      "dateCreation": "2025-12-18T06:26:10.877Z",
+      "lu": false
+    },
+    {
+      "id": 3,
+      "utilisateurId": 6,
+      "type": "annonce",
+      "titre": "adsum surgo curis",
+      "message": "Claustrum synagoga vorax convoco corrigo eum vomer cena decretum.",
+      "dateCreation": "2025-12-18T00:23:25.195Z",
+      "lu": false
+    }
+  ],
+  "favoris": [
+    {
+      "id": 1,
+      "utilisateurId": 1,
+      "annonceId": 3,
+      "dateAjout": "2025-12-17T12:02:05.828Z"
+    },
+    {
+      "id": 2,
+      "utilisateurId": 6,
+      "annonceId": 2,
+      "dateAjout": "2025-12-17T23:15:09.400Z"
+    },
+    {
+      "id": 3,
+      "utilisateurId": 7,
+      "annonceId": 1,
+      "dateAjout": "2025-12-17T19:01:41.889Z"
+    }
+  ],
+  "notes": [
+    {
+      "id": 1,
+      "donneurId": 10,
+      "receveurId": 9,
+      "note": 3,
+      "commentaire": "Cogo creo toties stips thesis clamo tonsor bos triduana.",
+      "dateNote": "2025-12-17T12:15:16.508Z"
+    },
+    {
+      "id": 2,
+      "donneurId": 9,
+      "receveurId": 6,
+      "note": 1,
+      "commentaire": "Celo adnuo catena stultus spargo.",
+      "dateNote": "2025-12-17T23:38:58.715Z"
+    },
+    {
+      "id": 3,
+      "donneurId": 3,
+      "receveurId": 10,
+      "note": 4,
+      "commentaire": "Truculenter vivo aiunt aiunt cursus denuncio pariatur uredo asperiores umerus.",
+      "dateNote": "2025-12-17T13:37:35.538Z"
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "acheteurId": 1,
+      "vendeurId": 3,
+      "annonceId": 2,
+      "montant": 214.2974798086169,
+      "dateTransaction": "2025-12-18T01:47:59.039Z",
+      "statut": "annulee"
+    }
+  ]
+}
